@@ -1,0 +1,7 @@
+name=Tile Combiner
+id=com.polydes.tilecombiner
+description=Combine scene tiles at runtime
+author=Justin Espedal
+website=http://www.polydes.com/
+version=1.0
+compatibility=all

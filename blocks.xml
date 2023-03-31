@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<palette>
+
+	<block
+		tag="combine-tiles"
+		spec="combine tiles"
+		code="com.polydes.tilecombiner.TileCombiner.run();"
+		type="action"
+		color="green"
+		returns="void">
+		<fields>
+		</fields>
+	</block>
+
+</palette>
