@@ -1,0 +1,19 @@
+{
+  "group": "com.polydes",
+  "id": "com.polydes.tilecombiner",
+  "name": "Tile Combiner",
+  "description": "Combine scene tiles at runtime",
+  "tags": ["physics"],
+  "type": "game",
+  "author": "Justin Espedal",
+  "website": "https://www.polydes.com/repo/engine/com.polydes.tilecombiner",
+  "repository": "https://www.polydes.com/repo",
+  "target": "stencyl-4.2.0",
+  "version": "1.0.0",
+
+  "icon": "icon.png",
+
+  "engine": {
+    "compatibility": "all"
+  }
+}
